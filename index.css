@@ -1,0 +1,75 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fa8dc0, #659ff0, #f3ec8e);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #631010;
+
+}
+
+h1{
+    font-size:clamp(1.8rem, 4vw, 2.9rem);
+    margin-bottom: 5px;
+    text-transform:capitalize;
+    letter-spacing: 1.5px;
+    text-shadow: 3px 2px 3px #061b3a;
+
+}
+h2{
+    font-size: clamp(3.5rem,8vw, 5.5rem);
+    margin: 15px 0;
+    color: rgb(155, 20, 20);
+    text-shadow: 3px 3px 2px #0e3877;
+
+}
+
+button{
+    width:clamp(240px,50vw, 320px);
+    height: 50px;
+    padding: 14px 0;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: bold;
+    color: antiquewhite;
+    cursor: pointer;
+    transition: transform 0.2s;
+    box-shadow: 1px 4px 5px grey;
+
+}
+
+#increment-btn {
+    background-color: #631010;
+
+}
+#increment-btn:hover{
+    background-color: #0b3d41;
+    transform: translateY(-2px);
+    color: rgb(248, 158, 83);
+    
+}
+
+#save-btn{
+    background-color: rgb(12, 94, 23);
+}
+
+#save-btn:hover{
+    background-color: #0b3d41;
+    transform: translateY(-2px);
+    color: rgb(248, 158, 83);
+}
+
+
+#save-el{
+    font-size: clamp(1rem,2vw,1.3rem);
+    font-family: 1rem;
+    font-weight: 500;
+    margin-top: 25px;
+    color: rgb(70, 62, 139);
+    
+}
